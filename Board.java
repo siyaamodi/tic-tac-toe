@@ -14,17 +14,18 @@ public class Board {
                 IntStream.range(0, 3).forEach(j -> board[i][j] = ' ')
         );
     }
+public void printBoard() {
+        System.out.println("Tic Tac Toe Board");
+        System.out.println("-------------");
 
-    public void printBoard() {
-        System.out.println("Tic Tac Toe Board with Positions");
-        System.out.println("-------------------------");
-
-        IntStream.range(0, 3).forEach(i -> {System.out.print("| ");
-            IntStream.range(0, 3).forEach(j -> System.out.print("("+ i + "," + j + ") | "));
+        for (int i = 0; i < 3; i++) {
+            System.out.print("| ");
+            for (int j = 0; j < 3; j++) {
+                System.out.print(board[i][j] + " | ");
+            }
             System.out.println();
-            System.out.println("-------------------------");
-        });
-
+            System.out.println("-------------");
+        }
     }
 
     public boolean move(int row, int col, char symbol) {

@@ -3,7 +3,7 @@ package TicTacToe;
 import java.util.Random;
 import java.util.Scanner;
 
-public class TocTacToe {
+public class TicTacToe {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         Random ra = new Random();
